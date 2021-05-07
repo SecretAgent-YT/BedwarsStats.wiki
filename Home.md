@@ -1,2 +1,2 @@
 Welcome to the BedwarsStats wiki!
-The website for this is available [here](bwstats.infinityfreeapp.com).
+The website for this is available at bwstats.infinityfreeapp.com
